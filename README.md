@@ -49,13 +49,29 @@ The smart contract implements a basic ERC-20-like token with the following featu
 
 ---
 
-## Screenshots
+## 📷 Screenshots
 
-The following screenshots are attached in the `screenshots` folder:
-- Contract compilation
-- Contract deployment
-- MetaMask transaction confirmation
-- Token balance visible in MetaMask
+Below are the screenshots captured during the development and deployment of the ERC-20 test token on the Sepolia test network.
+
+
+### 🔹 Contract Compilation (Remix)
+![Compile](screenshots/compile.png)
+
+### 🔹 Contract Deployment (Remix)
+![Deploy](screenshots/deploy.png)
+
+### 🔹 MetaMask Deployment Confirmation
+![MetaMask Deploy](screenshots/metamsk_deploy.png)
+
+### 🔹 Token Added to MetaMask Wallet
+![Token in Wallet](screenshots/token_in_wallet.png)
+
+### 🔹 Token Transfer Execution
+![Token Transfer](screenshots/transfer_token.png)
+
+### 🔹 About Contract
+![About](screenshots/about.png)
+
 
 ---
 
